@@ -31,4 +31,4 @@ Jackson王嘉爾澳門演唱會｜Jackson Wang王嘉爾宣布舉行首個個人�
 
 男團GOT7出身的港產韓星王嘉爾(Jackson)近年單飛發展順利，更成功進軍國際樂壇，連續兩年獲邀於美國大型音樂節「Coachella」表演，引起各界關注。今年Jackson宣布展開首個個人演唱會《JACKSON WANG MAGIC MAN WORLD TOUR 2023》，雖然暫時未知Jackson會否返家鄉香港開騷，但近近地的澳門就落實一連舉行兩場，演出日期為7月15及16日，地點是銀河綜藝館，門票由799元至2,599元不等，6月7日起於銀河綜藝館官網公開發售。
 
-購票連接：https://www.ticketbuynow.com/jackson-tickets/ 演唱會香港2023 Ticketbuynow門票有售
+購票連接：https://www.ticketbuynow.com/jackson-tickets 演唱會澳門2023 Ticketbuynow門票有售
